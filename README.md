@@ -33,6 +33,6 @@
 ### 1. Автоматическая установка
 
 ```bash
-wget https://raw.githubusercontent.com/sayoNATra/tspl-lab/main/install.sh
+wget https://raw.githubusercontent.com/faicetest-commits/tspl-lab/main/install.sh
 chmod +x install.sh
 ./install.sh

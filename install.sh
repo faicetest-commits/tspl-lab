@@ -14,7 +14,7 @@ echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
 sysctl -p
 
 # ВНИМАНИЕ: Замените YOUR_USERNAME и REPO_NAME на свои данные после загрузки на GitHub!
-BASE_URL="https://raw.githubusercontent.com/sayoNATra/tspl-lab/main"
+BASE_URL="https://raw.githubusercontent.com/faicetest-commits/tspl-lab/main"
 
 wget $BASE_URL/tspu_dpi.py -O /root/tspu_dpi.py
 wget $BASE_URL/tspu-toggle.sh -O /root/tspu-toggle.sh
