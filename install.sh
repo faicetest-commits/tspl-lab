@@ -1,5 +1,4 @@
 #!/bin/bash
-# TSPU-Lab Auto Installer
 
 echo "=========================================="
 echo "  TSPU-Lab Auto Installer v1.0"
@@ -13,7 +12,6 @@ pip3 install NetfilterQueue scapy
 echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
 sysctl -p
 
-# ВНИМАНИЕ: Замените YOUR_USERNAME и REPO_NAME на свои данные после загрузки на GitHub!
 BASE_URL="https://raw.githubusercontent.com/faicetest-commits/tspl-lab/main"
 
 wget $BASE_URL/tspu_dpi.py -O /root/tspu_dpi.py
